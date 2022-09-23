@@ -1,4 +1,4 @@
-# **Git Commit Message Rule**
+## **Git Commit Message Rule**
 
 ### **Format:  < type > commit message(최대한 자세하게, 한글로)**
 
@@ -19,7 +19,7 @@ ex)
 
 [crystal993] <feat> 로그인 기능 개발
 
-### Git-Flow 전략 / 브랜치 구조
+## Git-Flow 전략 / 브랜치 구조
 
 - master: 라이브 서버에 제품으로 출시되는 브랜치.
 - dev : 다음 출시 버전을 대비하여개발하는 브랜치.
@@ -27,6 +27,7 @@ ex)
 - hotfix: master 브랜치에서 발생한 버그를 수정하는 브랜치.
 ![깃flow](https://user-images.githubusercontent.com/89531122/192068288-78cc8ac7-e2a3-4574-8159-5ed5a67ba733.png)
 
+## 참고 코드
 ### index.css
 
 ```css
