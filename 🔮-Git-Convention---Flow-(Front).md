@@ -1,6 +1,6 @@
 ## **Git Commit Message Rule**
 
-### **Format:  < type > commit message(최대한 자세하게, 한글로)**
+- **Format:  < type > commit message(최대한 자세하게, 한글로)**
 
 - **feat** : 새로운 기능에 대한 커밋
 - **fix** : 버그 수정에 대한 커밋
